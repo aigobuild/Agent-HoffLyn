@@ -1,14 +1,8 @@
 # Hofflyn — Motion Chat
 
-> ⭐ **Like this project? [Star the repo](https://github.com/aigobuild/Agent-HoffLyn) to show your support!** ⭐
-
-[![GitHub stars](https://img.shields.io/github/stars/aigobuild/Agent-HoffLyn?style=social)](https://github.com/aigobuild/Agent-HoffLyn/stargazers)
-
 A motion-driven AI chat agent built with Next.js, featuring a glimmer hero, motion backgrounds, and a Hofflyn-branded interface.
 
-### 🔗 Live Demo
-
-Try the app right away: **https://aigobuild.github.io/Agent-HoffLyn/**
+**Live app:** https://aigobuild.github.io/Agent-HoffLyn/
 
 ![Hofflyn screenshot](screenshot.png)
 
@@ -55,12 +49,6 @@ To enable:
 1. Go to **Settings → Pages** in your GitHub repo
 2. Set Source to **GitHub Actions**
 3. Push to `main` — the workflow will build and deploy
-
-## Support the Project
-
-If Hofflyn is useful or you like what you see, give the repo a ⭐ — it helps others find the project.
-
-[![GitHub stars](https://img.shields.io/github/stars/aigobuild/Agent-HoffLyn?style=for-the-badge)](https://github.com/aigobuild/Agent-HoffLyn/stargazers)
 
 ## Component Library Reference (Aura.build)
 
